@@ -1,0 +1,287 @@
+{
+  "title": "Gestione della manutenzione del verde pubblico",
+  "description": "Raccolta e coordinamento delle richieste per parchi e aree verdi, con priorità, quartiere e avanzamento degli interventi.",
+  "accent": "emerald",
+  "pages": [
+    {
+      "id": "richieste-verde",
+      "title": "Richieste di manutenzione",
+      "description": "Bacheca delle segnalazioni inventate, raggruppate per stato e ordinate per priorità.",
+      "metrics": [
+        {
+          "label": "Richieste aperte",
+          "value": "8"
+        },
+        {
+          "label": "Priorità alta",
+          "value": "2"
+        },
+        {
+          "label": "In lavorazione",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Numero richiesta",
+        "Area verde",
+        "Quartiere",
+        "Problema",
+        "Priorità",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "RV-029-01",
+          "Parco delle Lanterne",
+          "Nubèra",
+          "Ramo spezzato",
+          "Alta",
+          "Nuova"
+        ],
+        [
+          "RV-029-02",
+          "Giardino delle Vele",
+          "Lunaria",
+          "Irrigazione guasta",
+          "Media",
+          "Da assegnare"
+        ],
+        [
+          "RV-029-03",
+          "Bosco delle Sorgenti",
+          "Veldora",
+          "Panchina danneggiata",
+          "Bassa",
+          "In lavorazione"
+        ],
+        [
+          "RV-029-04",
+          "Parco dei Nembi",
+          "Nubèra",
+          "Albero inclinato",
+          "Alta",
+          "Nuova"
+        ],
+        [
+          "RV-029-05",
+          "Orto delle Brume",
+          "Ceralba",
+          "Cestino pieno",
+          "Bassa",
+          "Completata"
+        ],
+        [
+          "RV-029-06",
+          "Giardino dei Coralli",
+          "Lunaria",
+          "Siepe da potare",
+          "Media",
+          "In lavorazione"
+        ],
+        [
+          "RV-029-07",
+          "Prato delle Comete",
+          "Veldora",
+          "Sentiero sconnesso",
+          "Media",
+          "Da assegnare"
+        ],
+        [
+          "RV-029-08",
+          "Parco delle Lanterne",
+          "Nubèra",
+          "Fontanella non funzionante",
+          "Bassa",
+          "Completata"
+        ]
+      ],
+      "form": [
+        "Numero richiesta",
+        "Area verde",
+        "Quartiere",
+        "Problema",
+        "Priorità",
+        "Stato"
+      ]
+    },
+    {
+      "id": "interventi-programmati",
+      "title": "Interventi programmati",
+      "description": "Attività assegnate per la manutenzione delle aree verdi, con date e squadre inventate.",
+      "metrics": [
+        {
+          "label": "Interventi pianificati",
+          "value": "6"
+        },
+        {
+          "label": "In attesa",
+          "value": "2"
+        },
+        {
+          "label": "Conclusi",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Codice intervento",
+        "Area verde",
+        "Quartiere",
+        "Attività",
+        "Data prevista",
+        "Squadra",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "IV-029-01",
+          "Parco delle Lanterne",
+          "Nubèra",
+          "Rimozione ramo",
+          "12/06/2026",
+          "Squadra Lumo",
+          "Pianificato"
+        ],
+        [
+          "IV-029-02",
+          "Giardino delle Vele",
+          "Lunaria",
+          "Riparazione irrigazione",
+          "13/06/2026",
+          "Squadra Vela",
+          "In corso"
+        ],
+        [
+          "IV-029-03",
+          "Bosco delle Sorgenti",
+          "Veldora",
+          "Sostituzione panchina",
+          "14/06/2026",
+          "Squadra Nubi",
+          "In attesa"
+        ],
+        [
+          "IV-029-04",
+          "Parco dei Nembi",
+          "Nubèra",
+          "Verifica stabilità albero",
+          "15/06/2026",
+          "Squadra Lumo",
+          "Pianificato"
+        ],
+        [
+          "IV-029-05",
+          "Orto delle Brume",
+          "Ceralba",
+          "Svuotamento cestini",
+          "16/06/2026",
+          "Squadra Vela",
+          "Completato"
+        ],
+        [
+          "IV-029-06",
+          "Giardino dei Coralli",
+          "Lunaria",
+          "Potatura siepe",
+          "17/06/2026",
+          "Squadra Nubi",
+          "Completato"
+        ]
+      ],
+      "form": [
+        "Codice intervento",
+        "Area verde",
+        "Quartiere",
+        "Attività",
+        "Data prevista",
+        "Squadra",
+        "Stato"
+      ]
+    },
+    {
+      "id": "aree-verdi",
+      "title": "Aree verdi seguite",
+      "description": "Elenco delle aree e dei referenti organizzativi inventati coinvolti nella cura del verde.",
+      "metrics": [
+        {
+          "label": "Aree censite",
+          "value": "6"
+        },
+        {
+          "label": "Quartieri coinvolti",
+          "value": "4"
+        },
+        {
+          "label": "Aree con attività attiva",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Codice area",
+        "Area verde",
+        "Quartiere",
+        "Tipologia",
+        "Organizzazione incaricata",
+        "Attività ricorrente"
+      ],
+      "rows": [
+        [
+          "AV-029-01",
+          "Parco delle Lanterne",
+          "Nubèra",
+          "Parco urbano",
+          "Consorzio Lumo Verde",
+          "Controllo alberature"
+        ],
+        [
+          "AV-029-02",
+          "Giardino delle Vele",
+          "Lunaria",
+          "Giardino pubblico",
+          "Cooperativa Vela Fiorita",
+          "Manutenzione irrigazione"
+        ],
+        [
+          "AV-029-03",
+          "Bosco delle Sorgenti",
+          "Veldora",
+          "Area boschiva",
+          "Consorzio Nubi Natura",
+          "Pulizia sentieri"
+        ],
+        [
+          "AV-029-04",
+          "Parco dei Nembi",
+          "Nubèra",
+          "Parco urbano",
+          "Consorzio Lumo Verde",
+          "Verifica arredi"
+        ],
+        [
+          "AV-029-05",
+          "Orto delle Brume",
+          "Ceralba",
+          "Orto condiviso",
+          "Cooperativa Bruma Coltiva",
+          "Cura delle aiuole"
+        ],
+        [
+          "AV-029-06",
+          "Giardino dei Coralli",
+          "Lunaria",
+          "Giardino pubblico",
+          "Cooperativa Vela Fiorita",
+          "Potatura siepi"
+        ]
+      ],
+      "form": [
+        "Codice area",
+        "Area verde",
+        "Quartiere",
+        "Tipologia",
+        "Organizzazione incaricata",
+        "Attività ricorrente"
+      ]
+    }
+  ],
+  "layout": "bacheca"
+}
